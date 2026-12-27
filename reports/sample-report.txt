@@ -1,0 +1,32 @@
+==================================================
+              LINUX SYSTEM MONITOR
+==================================================
+
+DATE: Sun Dec 27 05:05:01 PM UTC 2026
+HOSTNAME: Ubuncanonical
+UPTIME: up 1 hour, 34 minutes
+
+---------------- DISK INFORMATION ----------------
+Total disk space: 40G
+Used disk space: 7.0G
+Free disk space: 31G
+Disk usage: 19%
+Disk status: OK
+
+---------------- MEMORY INFORMATION --------------
+Total RAM: 5.3Gi
+Used RAM: 3.3Gi
+Free RAM: 338Mi
+RAM usage: 62.5%
+
+---------------- TOP 5 CPU PROCESSES ------------
+    PID COMMAND         %CPU %MEM
+   2565 gnome-shell      3.8  7.7
+   3886 firefox          2.9 13.7
+   6800 Isolated Web Co  2.5 11.0
+   4577 Isolated Web Co  2.0 13.2
+   5037 ptyxis           0.6  7.2
+
+==================================================
+              MONITORING COMPLETE
+==================================================
